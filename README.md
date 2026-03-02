@@ -1,12 +1,17 @@
-# Personal-Blog-UDACITY
-During the quarantine period, I have decided to make most out of it- improve my skills and overall personal value. As part of the FEND certification provided by [Udacity](https://www.udacity.com/), I was supposed to create a personal blog site. 
+<div align="center">
 
-[Check out the live site](personal-blog-udacity.netlify.app)
+# Personal Blog Udacity
 
-## Built with
-- HTML,
-- CSS
-- CSS Grid
-- Flexbox
-- Media Queries
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-green?style=flat-square)
 
+</div>
+
+---
+
+## Quick Start
+
+```bash
+git clone https://github.com/stussysenik/Personal-Blog-UDACITY.git
+cd Personal-Blog-UDACITY
+```
