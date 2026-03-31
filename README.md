@@ -1,17 +1,19 @@
-<div align="center">
+# Personal-Blog-UDACITY
 
-# Personal Blog Udacity
+Personal Blog Udacity
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active-green?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html&logoColor=white)
 
-</div>
+## About
+
+📦 **Project** built with HTML / CSS / JS.
+
+<!-- 
+  Add a demo GIF here:
+  ![Demo](demo.gif)
+-->
+
 
 ---
 
-## Quick Start
-
-```bash
-git clone https://github.com/stussysenik/Personal-Blog-UDACITY.git
-cd Personal-Blog-UDACITY
-```
+*Built by [@stussysenik](https://github.com/stussysenik)*
